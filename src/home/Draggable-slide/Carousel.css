@@ -1,0 +1,166 @@
+.carousel-container {
+  width: 100%;
+  padding: 100px 0;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-family: 'Oswald', sans-serif;
+  transition: 0.3s;
+  border-radius: 50px;
+}
+
+.nav-btn:hover {
+  background: #ff3c00;
+  border-color: #ff3c00;
+}
+
+.wrapper {
+  height: 550px; /* كبرناه شوية باش ياخد راحتو */
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.box {
+  width: 380px;
+  height: 100%;
+  padding: 40px 20px;
+  flex-shrink: 0;
+}
+
+.box__inner {
+  width: 100%;
+  height: 100%;
+  background: #151515; /* لون غامق أنيق */
+  border-radius: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  transition: all 0.6s cubic-bezier(0.2, 1, 0.2, 1);
+  border: 1px solid #222;
+  overflow: hidden;
+  
+}
+
+/* الكلمة الكبيرة فـ الخلفية */
+.card-bg-text {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-family: 'Anton', sans-serif;
+  font-size: 6rem;
+  color: rgba(255, 255, 255, 0.03);
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* حاوية الصورة مع أنيميشن */
+.card-img-container {
+  position: absolute;
+  top: 0%;
+  left: 50%;
+  height: 260px;
+  width: 100%;
+  transform: translateX(-50%);
+  overflow: hidden;
+
+
+}
+
+.card-img-container img {
+  width: 100%;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.6));
+    transform: translateY(-18%);
+}
+
+/* معلومات المنتج */
+.card-info {
+  z-index: 3;
+  opacity: 0.5; /* كيكون باهت إلا ما كانش active */
+  transition: 0.4s;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-info h3 {
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.card-price {
+  color: #ff3c00;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.card-desc {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* كيقطع النص فـ جوج سطور */
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* الـ Button اللي طلبتي */
+.explore-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+  width: fit-content;
+}
+
+.explore-btn:hover {
+  background: #ff3c00;
+  color: #fff;
+}
+
+.explore-btn .arrow {
+  transition: transform 0.3s;
+}
+
+.explore-btn:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* 🚀 التغييرات فاش كيكون الـ Card في الوسط (Active) */
+.box.active .box__inner {
+  background: #1a1a1a;
+  transform: scale(1.1);
+  border-color: #ff3c00;
+  box-shadow: 0 40px 100px rgba(255, 60, 0, 0.15);
+}
+
+.box.active .card-img-container {
+  transform: translate(-50%, -20px) rotate(0deg) scale(1.1);
+}
+
+.box.active .card-info {
+  opacity: 1;
+}

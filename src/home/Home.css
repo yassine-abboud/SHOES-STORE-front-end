@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Federant&family=Lobster&family=Oswald:wght@200..700&display=swap');
+
+/* ضروري باش السموتر يعرف يخدم */
+#smooth-wrapper {
+  overflow: hidden;
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(255, 255, 255);
+  z-index: 0;
+}
+
+#smooth-content {
+  overflow: visible;
+  width: 100%;
+  /* ما ديرش height: 100% هنا، خليه يتحدد بالمحتوى */
+}
+
+.home-wrapper {
+  width: 100%;
+  height: 100vh;
+  position: relative; /* هادي هي المرجع لي كيتجمعو فيه الصور */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #101010;
+   /* لون غامق باش يبان التصميم */
+}
+
+/* هادي هي الصورة ديال الخلفية (الديزاين اللي صاوبنا بالـ AI) */
+.img-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1; /* الطبقة الأولى */
+  
+}
+
+
+/* هادي هي الصورة ديال الصباط (Nike Joyride) اللي غاتحرك بـ GSAP */
+.img-wrapper2 {
+  position: absolute;
+  width: 35%;
+  height: 65%; /* تحكم فالحجم لي بغيتي */
+  z-index: 2; 
+
+
+}
+
+.text-section {
+  /* بدل vh بـ px أو % */
+  width: 500px; 
+  height: auto; /* خلي الارتفاع يتحدد على حسب النص */
+  text-align: left; /* المواقع الاحترافية كيديرو النص لليسر والصباط لليمن */
+  
+  color: rgb(199, 196, 196);
+  position: absolute;
+  z-index: 10; /* طلع الـ z-index مزيان باش تضمن النص فوق كلشي */
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  
+  /* لمنع أي مشاكل مع الـ GSAP animation */
+  overflow: visible; 
+}
+
+.nike-title {
+ font-family: "Caveat", cursive;
+  font-optical-sizing: auto;    
+   font-size: 70px;
+  margin-top: 40px;
+  font-style: normal;
+
+}
+
+.nike-sub{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+    font-size: 25px;
+    margin-top: 20px;
+
+}
+
+.home-button {
+  margin-top: 50px;
+  padding: 12px 30px; /* كبر البوطون شوية */
+  font-size: 1rem;
+  background: rgb(207, 104, 8);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block; /* تأكد أنها كتعامل كـ block باش يبان الـ margin */
+  position: relative; 
+  z-index: 11;
+}
+
+.home-button:hover {
+  color: #101010;
+  background-color: white;
+  transform: scale(1.2);
+  transition: all 0.3s ease;
+}
+
+.part2 {
+  padding: 100px 0;
+  background-color: rgb(255, 255, 255); /* باش يجي متناسق مع Nike theme */
+  overflow: hidden; /* ضروري باش الـ Loop ما يخرجش على الجناب */
+}
+
+.section-title {
+  text-align: center;
+  color: #000000;
+  font-family: 'Anton', sans-serif; /* بحال الستيل ديال Nike */
+  font-size: 3rem;
+  margin-bottom: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
